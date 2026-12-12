@@ -1,1 +1,1 @@
-require('fs').writeFileSync((n='/input/'+require('fs').readdirSync('/input')).replace(/in/g,'out'),require('fs').readFileSync(n,'utf8').replace(/(\w)\1*/g,n=>n.length+n[0]).replace(/.+\n/,''))
+require('fs').writeFileSync((n='/input/'+require('fs').readdirSync('/input')).replace(/in/g,'out'),require('fs').readFileSync(n,'utf8').replace(/.+\n/,'').replace(/(\w)\1*/g,s=>s.length+s[0]))
